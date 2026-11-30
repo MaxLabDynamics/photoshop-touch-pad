@@ -1,0 +1,6 @@
+/build/
+/sdk/
+*.obj
+*.lib
+*.exp
+*.pdb

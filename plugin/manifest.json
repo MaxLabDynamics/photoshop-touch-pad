@@ -1,0 +1,80 @@
+{
+  "manifestVersion": 6,
+  "id": "com.touchpad.photoshop.local",
+  "name": "Photoshop Touch Pad",
+  "version": "2.0.2",
+  "main": "index.html",
+  "host": {
+    "app": "PS",
+    "minVersion": "24.2.0",
+    "data": {
+      "apiVersion": 2
+    }
+  },
+  "requiredPermissions": {
+    "enableAddon": true
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "touchPad",
+      "label": {
+        "default": "Touch Pad"
+      },
+      "minimumSize": {
+        "width": 220,
+        "height": 220
+      },
+      "preferredDockedSize": {
+        "width": 320,
+        "height": 450
+      },
+      "icons": [
+        {
+          "path": "dock-pad.png",
+          "width": 23,
+          "height": 23,
+          "scale": [
+            1,
+            1.25,
+            1.5,
+            2
+          ],
+          "theme": [
+            "darkest",
+            "dark",
+            "medium",
+            "light",
+            "lightest",
+            "all"
+          ]
+        }
+      ],
+      "maximumSize": {
+        "width": 1600,
+        "height": 1400
+      },
+      "preferredFloatingSize": {
+        "width": 430,
+        "height": 490
+      }
+    }
+  ],
+  "icons": [
+    {
+      "path": "icon.png",
+      "width": 48,
+      "height": 48,
+      "scale": [
+        1,
+        2
+      ],
+      "species": [
+        "pluginList"
+      ]
+    }
+  ],
+  "addon": {
+    "name": "touchpad.uxpaddon"
+  }
+}
