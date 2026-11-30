@@ -38,4 +38,6 @@ If the installer cannot find Adobe's installer, check that Creative Cloud Deskto
 
 ## Free use and no resale
 
-This plugin is free to use. Selling it or selling a modified version is prohibited. Use it at your own risk. MaxLab Dynamics LLC provides it as is, without warranty. See [the license](LICENSE.md) for the full terms.
+Anyone can use this plugin for free and modify or improve it for their own use. Selling the plugin or any modified version is prohibited.
+
+This plugin is in early development. Bugs, glitches, and compatibility issues are possible. See [the license](LICENSE.md) for the warranty and liability terms.
